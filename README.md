@@ -1,5 +1,7 @@
 # MUNE — SAVIT-BAG Showcase
 
+🔗 **라이브 쇼케이스 보기**: https://mune-savit-bag.vercel.app
+
 > **Spend Smart, Live Better**
 
 **MUNE (Mute + New)** 의 스마트 쇼핑백 **SAVIT-BAG (Save + It)** 제품 쇼케이스 웹사이트입니다.
